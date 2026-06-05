@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>TROCAR: Nome do Sistema</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow { background-color: #f5f5f5; }</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <property name="leftMargin"><number>20</number></property>
+    <property name="topMargin"><number>20</number></property>
+    <property name="rightMargin"><number>20</number></property>
+    <property name="bottomMargin"><number>20</number></property>
+    <property name="spacing"><number>15</number></property>
+
+    <!-- TITULO: troque o texto e a cor -->
+    <item>
+     <widget class="QLabel" name="lblTitulo">
+      <property name="text">
+       <string>TROCAR: Titulo do Sistema</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font-size: 22px; font-weight: bold; color: #1976D2; padding: 10px;</string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- FORMULARIO: adicione seus campos aqui -->
+    <item>
+     <widget class="QGroupBox" name="grpFormulario">
+      <property name="title">
+       <string>TROCAR: Nome do Formulario</string>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+        QGroupBox { font-size: 14px; font-weight: bold; border: 2px solid #1976D2; border-radius: 8px; margin-top: 10px; padding-top: 15px; }
+        QGroupBox::title { subcontrol-origin: margin; left: 15px; padding: 0 5px; color: #1976D2; }
+       </string>
+      </property>
+      <layout class="QFormLayout" name="formLayout">
+       <property name="leftMargin"><number>15</number></property>
+       <property name="topMargin"><number>20</number></property>
+       <property name="rightMargin"><number>15</number></property>
+       <property name="bottomMargin"><number>15</number></property>
+       <property name="horizontalSpacing"><number>15</number></property>
+       <property name="verticalSpacing"><number>12</number></property>
+
+       <!--
+         CAMPO 1: QLineEdit (texto livre)
+         Troque "lblCampo1" e "txtCampo1" pelos nomes que quiser
+       -->
+       <item row="0" column="0">
+        <widget class="QLabel" name="lblCampo1">
+         <property name="text"><string>TROCAR: Campo 1:</string></property>
+         <property name="styleSheet"><string notr="true">font-weight: normal; font-size: 13px;</string></property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="txtCampo1">
+         <property name="placeholderText"><string>TROCAR: dica do campo</string></property>
+         <property name="styleSheet"><string notr="true">padding: 6px; border: 1px solid #ccc; border-radius: 4px; font-size: 13px;</string></property>
+        </widget>
+       </item>
+
+       <!--
+         CAMPO 2: QComboBox (escolher de uma lista)
+         Troque os itens da lista
+       -->
+       <item row="1" column="0">
+        <widget class="QLabel" name="lblCampo2">
+         <property name="text"><string>TROCAR: Campo 2:</string></property>
+         <property name="styleSheet"><string notr="true">font-weight: normal; font-size: 13px;</string></property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QComboBox" name="cmbCampo2">
+         <property name="styleSheet"><string notr="true">padding: 6px; font-size: 13px;</string></property>
+         <item><property name="text"><string>TROCAR: Opcao 1</string></property></item>
+         <item><property name="text"><string>TROCAR: Opcao 2</string></property></item>
+         <item><property name="text"><string>TROCAR: Opcao 3</string></property></item>
+        </widget>
+       </item>
+
+       <!--
+         CAMPO 3: QSpinBox (numero)
+         Troque min, max e valor inicial
+       -->
+       <item row="2" column="0">
+        <widget class="QLabel" name="lblCampo3">
+         <property name="text"><string>TROCAR: Campo 3:</string></property>
+         <property name="styleSheet"><string notr="true">font-weight: normal; font-size: 13px;</string></property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QSpinBox" name="spnCampo3">
+         <property name="minimum"><number>1</number></property>
+         <property name="maximum"><number>100</number></property>
+         <property name="value"><number>1</number></property>
+         <property name="styleSheet"><string notr="true">padding: 6px; font-size: 13px;</string></property>
+        </widget>
+       </item>
+
+       <!--
+         COPIE E COLE MAIS CAMPOS AQUI SE PRECISAR
+         Mude o row="3", row="4", etc.
+         Mude os names: txtCampo4, cmbCampo5, spnCampo6...
+       -->
+
+      </layout>
+     </widget>
+    </item>
+
+    <!-- BOTOES -->
+    <item>
+     <layout class="QHBoxLayout" name="layoutBotoes">
+      <property name="spacing"><number>10</number></property>
+      <item>
+       <widget class="QPushButton" name="btnSalvar">
+        <property name="text"><string>Salvar</string></property>
+        <property name="styleSheet">
+         <string notr="true">
+          QPushButton { background-color: #4CAF50; color: white; font-size: 14px; font-weight: bold; padding: 10px 20px; border: none; border-radius: 6px; }
+          QPushButton:hover { background-color: #388E3C; }
+         </string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnLimpar">
+        <property name="text"><string>Limpar</string></property>
+        <property name="styleSheet">
+         <string notr="true">
+          QPushButton { background-color: #757575; color: white; font-size: 14px; padding: 10px 20px; border: none; border-radius: 6px; }
+          QPushButton:hover { background-color: #616161; }
+         </string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- TABELA: troque as colunas -->
+    <item>
+     <widget class="QLabel" name="lblRegistros">
+      <property name="text"><string>TROCAR: Titulo da Tabela</string></property>
+      <property name="styleSheet"><string notr="true">font-size: 16px; font-weight: bold; color: #333; margin-top: 5px;</string></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tblRegistros">
+      <property name="styleSheet">
+       <string notr="true">
+        QTableWidget { border: 1px solid #ccc; border-radius: 4px; font-size: 12px; }
+        QHeaderView::section { background-color: #1976D2; color: white; font-weight: bold; padding: 6px; border: none; }
+       </string>
+      </property>
+      <property name="columnCount"><number>3</number></property>
+      <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
+      <property name="selectionBehavior"><set>QAbstractItemView::SelectRows</set></property>
+      <property name="alternatingRowColors"><bool>true</bool></property>
+      <column><property name="text"><string>TROCAR: Coluna 1</string></property></column>
+      <column><property name="text"><string>TROCAR: Coluna 2</string></property></column>
+      <column><property name="text"><string>TROCAR: Coluna 3</string></property></column>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

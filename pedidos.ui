@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Lanchonete - Sistema de Pedidos</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    QMainWindow { background-color: #f5f5f5; }
+   </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <property name="leftMargin">
+     <number>20</number>
+    </property>
+    <property name="topMargin">
+     <number>20</number>
+    </property>
+    <property name="rightMargin">
+     <number>20</number>
+    </property>
+    <property name="bottomMargin">
+     <number>20</number>
+    </property>
+    <property name="spacing">
+     <number>15</number>
+    </property>
+
+    <!-- Titulo -->
+    <item>
+     <widget class="QLabel" name="lblTitulo">
+      <property name="text">
+       <string>Novo Pedido</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+        font-size: 22px;
+        font-weight: bold;
+        color: #d32f2f;
+        padding: 10px;
+       </string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Formulario -->
+    <item>
+     <widget class="QGroupBox" name="grpFormulario">
+      <property name="title">
+       <string>Dados do Pedido</string>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+        QGroupBox {
+          font-size: 14px;
+          font-weight: bold;
+          border: 2px solid #d32f2f;
+          border-radius: 8px;
+          margin-top: 10px;
+          padding-top: 15px;
+        }
+        QGroupBox::title {
+          subcontrol-origin: margin;
+          left: 15px;
+          padding: 0 5px;
+          color: #d32f2f;
+        }
+       </string>
+      </property>
+      <layout class="QFormLayout" name="formLayout">
+       <property name="leftMargin">
+        <number>15</number>
+       </property>
+       <property name="topMargin">
+        <number>20</number>
+       </property>
+       <property name="rightMargin">
+        <number>15</number>
+       </property>
+       <property name="bottomMargin">
+        <number>15</number>
+       </property>
+       <property name="horizontalSpacing">
+        <number>15</number>
+       </property>
+       <property name="verticalSpacing">
+        <number>12</number>
+       </property>
+
+       <item row="0" column="0">
+        <widget class="QLabel" name="lblCliente">
+         <property name="text">
+          <string>Cliente:</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-weight: normal; font-size: 13px;</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="txtCliente">
+         <property name="placeholderText">
+          <string>Nome do cliente</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">
+           padding: 6px;
+           border: 1px solid #ccc;
+           border-radius: 4px;
+           font-size: 13px;
+          </string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="1" column="0">
+        <widget class="QLabel" name="lblItem">
+         <property name="text">
+          <string>Item:</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-weight: normal; font-size: 13px;</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QComboBox" name="cmbItem">
+         <property name="styleSheet">
+          <string notr="true">
+           padding: 6px;
+           font-size: 13px;
+          </string>
+         </property>
+         <item>
+          <property name="text">
+           <string>X-Burger - R$ 15,00</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>X-Salada - R$ 18,00</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Hot Dog - R$ 10,00</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Refrigerante - R$ 6,00</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Suco Natural - R$ 8,00</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+
+       <item row="2" column="0">
+        <widget class="QLabel" name="lblQtd">
+         <property name="text">
+          <string>Quantidade:</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-weight: normal; font-size: 13px;</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QSpinBox" name="spnQtd">
+         <property name="minimum">
+          <number>1</number>
+         </property>
+         <property name="maximum">
+          <number>20</number>
+         </property>
+         <property name="value">
+          <number>1</number>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">
+           padding: 6px;
+           font-size: 13px;
+          </string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+
+    <!-- Botoes -->
+    <item>
+     <layout class="QHBoxLayout" name="layoutBotoes">
+      <property name="spacing">
+       <number>10</number>
+      </property>
+      <item>
+       <widget class="QPushButton" name="btnSalvar">
+        <property name="text">
+         <string>Salvar Pedido</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+          QPushButton {
+            background-color: #4CAF50;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+          }
+          QPushButton:hover {
+            background-color: #388E3C;
+          }
+         </string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnLimpar">
+        <property name="text">
+         <string>Limpar</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+          QPushButton {
+            background-color: #757575;
+            color: white;
+            font-size: 14px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+          }
+          QPushButton:hover {
+            background-color: #616161;
+          }
+         </string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- Tabela de pedidos -->
+    <item>
+     <widget class="QLabel" name="lblPedidos">
+      <property name="text">
+       <string>Pedidos Realizados</string>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+        font-size: 16px;
+        font-weight: bold;
+        color: #333;
+        margin-top: 5px;
+       </string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tblPedidos">
+      <property name="styleSheet">
+       <string notr="true">
+        QTableWidget {
+          border: 1px solid #ccc;
+          border-radius: 4px;
+          font-size: 12px;
+        }
+        QHeaderView::section {
+          background-color: #d32f2f;
+          color: white;
+          font-weight: bold;
+          padding: 6px;
+          border: none;
+        }
+       </string>
+      </property>
+      <property name="columnCount">
+       <number>4</number>
+      </property>
+      <property name="editTriggers">
+       <set>QAbstractItemView::NoEditTriggers</set>
+      </property>
+      <property name="selectionBehavior">
+       <set>QAbstractItemView::SelectRows</set>
+      </property>
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+      <column>
+       <property name="text"><string>Cliente</string></property>
+      </column>
+      <column>
+       <property name="text"><string>Item</string></property>
+      </column>
+      <column>
+       <property name="text"><string>Qtd</string></property>
+      </column>
+      <column>
+       <property name="text"><string>Total</string></property>
+      </column>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
